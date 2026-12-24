@@ -16,6 +16,9 @@ jobs:
   build:
 
     runs-on: ${{ matrix.os }}
+    permissions:
+      contents: read
+      id-token: write # lets Codecov verify uploads without a stored token
     strategy:
       matrix:
         os : [ubuntu-latest, windows-latest, macos-latest]
@@ -47,6 +50,6 @@ jobs:
       if: ${{ matrix.os == 'ubuntu-latest' && matrix.python-version == '3.10' }}
       uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
       with:
-        token: ${{ secrets.CODECOV_TOKEN }}
+        use_oidc: true
         files: coverage.xml
         fail_ci_if_error: false
