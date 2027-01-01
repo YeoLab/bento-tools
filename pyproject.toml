@@ -40,7 +40,7 @@ docs = [
     "sphinxawesome-theme>=5.1.1",
     "myst-nb>=1.0.0",
     "sphinx-autodoc-typehints>=2.0.1",
-    "sphinx-autobuild<=2024.2.4",
+    "sphinx-autobuild<=2024.10.3",
 ]
 extras = ["torch>=2.13.0", "spatialdata-plot>=0.2.4"]
 all = ["bento-tools[docs]", "bento-tools[extras]"]
