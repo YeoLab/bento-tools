@@ -20,11 +20,11 @@ dependencies = [
     "sparse>=0.15.1",
     "spatialdata>=0.2.2",
     "tensorly>=0.8.1",
-    "tqdm>=4.66.2",
+    "tqdm>=4.66.3",
     "upsetplot>=0.9.0",
     "xgboost>=2.0.3,<3.0",
     "statsmodels>=0.14.1",
-    "scikit-learn<1.6.0",
+    "scikit-learn>=1.5.0,<1.6.0",
     "ipywidgets>=8.1.5",
     "tomli>=2.2.1",
 ]
@@ -42,7 +42,7 @@ docs = [
     "sphinx-autodoc-typehints>=2.0.1",
     "sphinx-autobuild<=2024.2.4",
 ]
-extras = ["torch>=2.2.2", "spatialdata-plot>=0.2.4"]
+extras = ["torch>=2.13.0", "spatialdata-plot>=0.2.4"]
 all = ["bento-tools[docs]", "bento-tools[extras]"]
 
 [build-system]
